@@ -4,24 +4,32 @@ PokoPred Dashboard — Modern Streamlit multi-page application using st.navigati
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import streamlit as st
 
 import db
 from views import analytics, league_tables, predictions
+
+ASSETS_DIR = Path(__file__).resolve().parent / "assets"
+LOGO_PATH = str(ASSETS_DIR / "pokopred_logo.svg")
+EMBLEM_SVG_PATH = str(ASSETS_DIR / "pokopred_emblem.svg")
+EMBLEM_PNG_PATH = str(ASSETS_DIR / "pokopred_emblem.png")
 
 
 def run() -> None:
     """Configure page, verify DB connectivity, and run st.navigation."""
     st.set_page_config(
         page_title="PokoPred Dashboard",
-        page_icon="⚽",
+        page_icon=EMBLEM_PNG_PATH,
         layout="wide",
         initial_sidebar_state="expanded",
     )
 
-    # Sidebar brand header & cached DB status
+    st.logo(LOGO_PATH, icon_image=EMBLEM_SVG_PATH, size="large")
+
+    # Sidebar status & refresh controls
     with st.sidebar:
-        st.markdown("## ⚽ PokoPred")
         st.caption("Football Match Predictions & Analytics")
 
         is_ok, err_msg = db.check_connection()

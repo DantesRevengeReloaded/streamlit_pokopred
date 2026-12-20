@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none">
+  <defs>
+    <linearGradient id="crestBorder" x1="12" y1="6" x2="84" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ECDC4"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="crestFill" x1="48" y1="8" x2="48" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2233"/>
+      <stop offset="100%" stop-color="#0E1117"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="26" y1="58" x2="70" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ECDC4"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Mark -->
+  <g transform="translate(4, 4) scale(0.68)">
+    <path
+      d="M64 8L108 24V62C108 89.5 89.4 111.4 64 120C38.6 111.4 20 89.5 20 62V24L64 8Z"
+      fill="url(#crestFill)"
+      stroke="url(#crestBorder)"
+      stroke-width="5.5"
+      stroke-linejoin="round"
+    />
+    <polygon
+      points="64,26 92,42 92,74 64,90 36,74 36,42"
+      fill="none"
+      stroke="#4ECDC4"
+      stroke-opacity="0.25"
+      stroke-width="2"
+    />
+    <polyline
+      points="36,74 52,60 64,67 86,43"
+      fill="none"
+      stroke="url(#pulseGrad)"
+      stroke-width="6.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <polyline
+      points="75,42 87,42 87,54"
+      fill="none"
+      stroke="#22C55E"
+      stroke-width="5.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="36" cy="74" r="4.5" fill="#4ECDC4"/>
+    <circle cx="52" cy="60" r="4.5" fill="#38BDF8"/>
+    <circle cx="64" cy="67" r="4.5" fill="#4ECDC4"/>
+    <circle cx="87" cy="42" r="5" fill="#22C55E"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="102" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">
+    <tspan fill="#FAFAFA">Poko</tspan><tspan fill="#4ECDC4">Pred</tspan>
+  </text>
+  <text x="104" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="3.2" fill="#8B949E">
+    FOOTBALL ANALYTICS
+  </text>
+</svg>
