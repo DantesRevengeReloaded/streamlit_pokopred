@@ -2,6 +2,8 @@
 
 A modern multi-page Streamlit application for exploring PokoPred football match predictions, geospatial match maps, historical analytics, and league standings backed by PostgreSQL (local or Neon).
 
+- **Repository:** https://github.com/DantesRevengeReloaded/streamlit_pokopred
+
 ## Pages
 
 1. **🎯 Predictions & Map** — Browse the latest (or historical) prediction sessions with interactive table row selection and MapLibre (`go.Scattermap`) pin clicks that open a full Match Inspector (team form & standings comparison, stadium/venue, weather forecast, and model prediction details).
@@ -40,3 +42,9 @@ Credentials are loaded in priority order:
 3. Optional fallback `../config.json`
 
 SSL mode defaults to `prefer` for `localhost` / `127.0.0.1` and `require` for remote hosts (such as Neon).
+
+## Running Tests
+
+```bash
+pytest -v
+```
